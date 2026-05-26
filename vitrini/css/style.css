@@ -1,0 +1,13 @@
+.navbar-brand img {
+    height: 60px;   /* aumenta a logo */
+}
+
+.navbar .nav-link {
+    font-size: 1.25rem;  /* aumenta os tópicos */
+    padding: 14px 20px;
+    font-weight: 700;
+}
+
+.navbar {
+    min-height: 80px;  /* dá mais altura pra barra */
+}
